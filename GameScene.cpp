@@ -21,7 +21,6 @@ void GameScene::Initialize() {
 
 // 更新
 void GameScene::Update() {
-
 	skyDome_->Update();
 	enemy_->Update();
 }
