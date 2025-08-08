@@ -1,9 +1,7 @@
 #pragma once
+#include "Enemy.h"
 #include "KamataEngine.h"
-#include "Model2.h"
-#include "TitleScene.h"
-#include "Stage.h"
-#include "Player.h"
+#include "SkyDome.h"
 
 using namespace KamataEngine;
 
@@ -22,22 +20,18 @@ public:
 	// 解放
 	~GameScene();
 
-	
-
 private:
 	// ワールド変換データ
 	WorldTransform worldTransform_;
 	// モデル
-	Model2* modelSquare_ = nullptr;
-
 	uint32_t textureHandle_ = 0;
 
+	// カメラ
 	Camera* camera_;
 
-	TitleScene titleScene_;
+	// 天球
+	SkyDome* skyDome_;
 
-	Stage stage_;
-
-	Player* player_;
-
+	// 敵
+	Enemy* enemy_;
 };

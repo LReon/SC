@@ -1,27 +1,22 @@
 #pragma once
+
 #include <KamataEngine.h>
-
-
 using namespace KamataEngine;
+class SkyDome {
 
-class Player {
-	
 public:
+	// 初期化
 	void Initialize(Camera* camera);
-
+	// 更新
 	void Update();
-	
+	// 描画
 	void Draw();
 
 private:
-
-	Model* playerModel = nullptr;
-
-	uint32_t textureHandle = 0;
-
+	// スカイドームのモデル
+	Model* skyDomeModel = nullptr;
+	// ワールド
 	WorldTransform worldTransform;
-	
+	// カメラ
 	Camera* camera_ = nullptr;
-\
-
 };
